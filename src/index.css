@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-system, system-ui, -apple-system, sans-serif;
+
+  /* Palet biru navy PO TYAGA */
+  --color-navy-50: #eff6fd;
+  --color-navy-100: #d9e9f8;
+  --color-navy-200: #b3d2f0;
+  --color-navy-300: #7fb1e4;
+  --color-navy-400: #4590d4;
+  --color-navy-500: #2373bd;
+  --color-navy-600: #145da3;
+  --color-navy-700: #0f4a87;
+  --color-navy-800: #0d3c6e;
+  --color-navy-900: #0a2f57;
+  --color-navy-950: #06203d;
+
+  --color-accent-300: #7dd3fc;
+  --color-accent-400: #38bdf8;
+  --color-accent-500: #0ea5e9;
+
+  --animate-fade-up: fade-up 0.7s ease both;
+  --animate-fade-in: fade-in 0.5s ease both;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #ffffff;
+  color: #0a2f57;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: #145da3;
+  color: #fff;
+}
+
+/* Scrollbar tipis bernuansa navy */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #eff6fd;
+}
+::-webkit-scrollbar-thumb {
+  background: #0f4a87;
+  border-radius: 8px;
+}
+
+/* Animasi reveal saat section masuk viewport */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s ease;
+}
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

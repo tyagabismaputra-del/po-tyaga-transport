@@ -1,0 +1,922 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a1f3c" />
+    <meta
+      name="description"
+      content="PO TYAGA TRANSPORT menyediakan jasa bus pariwisata untuk wisata, study tour, ziarah, dan perjalanan rombongan. Armada terawat, sopir berpengalaman, dan tarif transparan."
+    />
+    <title>PO TYAGA TRANSPORT — Jasa Bus Pariwisata Terpercaya</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a1f3c'/%3E%3Cpath d='M16 20h32v18H16z' fill='none' stroke='white' stroke-width='4'/%3E%3Ccircle cx='24' cy='42' r='4' fill='white'/%3E%3Ccircle cx='40' cy='42' r='4' fill='white'/%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script>
+      if ("IntersectionObserver" in window) {
+        document.documentElement.classList.add("reveal-ready");
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#konten">Lewati ke konten</a>
+
+    <header class="site-header" id="siteHeader">
+      <div class="container header-inner">
+        <a class="brand" href="#beranda" aria-label="PO TYAGA TRANSPORT, beranda">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <rect x="4" y="8" width="24" height="15" rx="4" stroke="currentColor" stroke-width="2" />
+              <path d="M4 13h24M9 23v3M23 23v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              <circle cx="10" cy="24" r="2.5" fill="currentColor" />
+              <circle cx="22" cy="24" r="2.5" fill="currentColor" />
+            </svg>
+          </span>
+          <span class="brand-text"><strong>PO TYAGA</strong><span>TRANSPORT</span></span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Navigasi utama">
+          <a class="nav-link" href="#beranda">Beranda</a>
+          <a class="nav-link" href="#tentang">Tentang Kami</a>
+          <a class="nav-link" href="#layanan">Layanan</a>
+          <a class="nav-link" href="#armada">Armada</a>
+          <a class="nav-link" href="#pemesanan">Pemesanan</a>
+          <a class="nav-link" href="#kontak">Kontak</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            class="btn btn-sm btn-whatsapp header-cta"
+            data-wa="Halo PO TYAGA TRANSPORT, saya ingin konsultasi jasa sewa bus pariwisata."
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+            </svg>
+            <span>WhatsApp</span>
+          </a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-label="Buka menu navigasi"
+            aria-controls="mobileMenu"
+            aria-expanded="false"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+
+      <div class="mobile-menu" id="mobileMenu">
+        <nav aria-label="Navigasi seluler">
+          <a class="nav-link" href="#beranda">Beranda</a>
+          <a class="nav-link" href="#tentang">Tentang Kami</a>
+          <a class="nav-link" href="#layanan">Layanan</a>
+          <a class="nav-link" href="#armada">Armada</a>
+          <a class="nav-link" href="#pemesanan">Pemesanan</a>
+          <a class="nav-link" href="#kontak">Kontak</a>
+        </nav>
+        <a
+          class="btn btn-whatsapp btn-block"
+          data-wa="Halo PO TYAGA TRANSPORT, saya ingin konsultasi jasa sewa bus pariwisata."
+        >
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+          </svg>
+          Chat via WhatsApp
+        </a>
+      </div>
+    </header>
+
+    <main id="konten">
+      <section class="hero" id="beranda">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="eyebrow"><span class="eyebrow-dot"></span> Jasa bus pariwisata terpercaya</span>
+            <h1>
+              Sewa bus pariwisata untuk perjalanan yang
+              <span class="hero-highlight">nyaman</span>, aman, dan terpercaya.
+            </h1>
+            <p class="hero-text">
+              PO TYAGA TRANSPORT menyediakan bus untuk wisata, study tour, ziarah, dan
+              perjalanan rombongan. Armada terawat, sopir berpengalaman, dan tarif
+              transparan — siap menemani setiap perjalanan Anda.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#armada">Lihat armada</a>
+              <a
+                class="btn btn-outline"
+                data-wa="Halo PO TYAGA TRANSPORT, saya ingin konsultasi jasa sewa bus pariwisata."
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                </svg>
+                Konsultasi via WhatsApp
+              </a>
+            </div>
+            <ul class="hero-trust">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Armada terawat &amp; bersih
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Sopir berpengalaman
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                Tarif transparan
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-visual">
+            <div class="hero-image-wrap">
+              <img
+                src="https://images.pexels.com/photos/41679367/pexels-photo-41679367.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1400&amp;h=1750&amp;q=80"
+                alt="Bus pariwisata modern saat melaju di jalan raya"
+                width="1400"
+                height="1750"
+                fetchpriority="high"
+              />
+            </div>
+            <div class="hero-sticker" aria-hidden="true">
+              <strong>25+</strong>
+              <span>unit armada</span>
+            </div>
+            <div class="hero-float">
+              <span class="hero-float-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <div>
+                <strong>Armada terawat</strong>
+                <span>Siap melayani Anda</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="tentang">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-media reveal">
+              <div class="about-image">
+                <img
+                  src="https://images.pexels.com/photos/29631642/pexels-photo-29631642.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=1100&amp;h=1375&amp;q=80"
+                  alt="Kabin bus pariwisata yang bersih dan nyaman"
+                  width="1100"
+                  height="1375"
+                  loading="lazy"
+                />
+              </div>
+              <div class="about-badge">
+                <span class="about-badge-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Sejak 2015</strong>
+                  <span>Melayani dengan hati</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-content reveal">
+              <span class="section-eyebrow">Tentang Kami</span>
+              <h2>PO Tyaga Transport, mitra perjalanan Anda</h2>
+              <p>
+                Didirikan pada tahun 2015, PO TYAGA TRANSPORT tumbuh dari armada kecil
+                menjadi jasa bus pariwisata yang dipercaya sekolah, perusahaan, masjid,
+                komunitas, dan keluarga di berbagai daerah.
+              </p>
+              <p>
+                Kami percaya perjalanan yang menyenangkan dimulai dari kenyamanan di jalan.
+                Setiap unit kami dilengkapi AC dingin, kursi empuk, dan fasilitas pendukung,
+                dikendarai sopir profesional yang mengutamakan keselamatan di atas segalanya.
+              </p>
+
+              <ul class="check-list">
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Armada selalu dalam kondisi prima &amp; terawat
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Sopir berlisensi, berpengalaman, dan ramah
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Tarif transparan tanpa biaya tersembunyi
+                </li>
+                <li>
+                  <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <path d="m5 12 5 5L20 7" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  Siap melayani rute dalam dan luar kota
+                </li>
+              </ul>
+
+              <a class="btn btn-primary" href="#kontak">Konsultasikan perjalanan Anda</a>
+            </div>
+          </div>
+
+          <div class="stats reveal">
+            <div class="stat">
+              <strong>10+</strong>
+              <span>Tahun pengalaman</span>
+            </div>
+            <div class="stat">
+              <strong>25+</strong>
+              <span>Unit armada</span>
+            </div>
+            <div class="stat">
+              <strong>4.800+</strong>
+              <span>Perjalanan selesai</span>
+            </div>
+            <div class="stat">
+              <strong>98%</strong>
+              <span>Kepuasan pelanggan</span>
+            </div>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-card reveal">
+              <span class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 17V8l8-4 8 4v9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M4 12h16M9 21v-5h6v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Armada Terawat &amp; Bersih</h3>
+              <p>Setiap unit melalui pemeriksaan dan dibersihkan sebelum berangkat.</p>
+            </article>
+            <article class="why-card reveal">
+              <span class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="8" r="3.5" stroke="currentColor" stroke-width="2" />
+                  <path d="M5 20c0-4 3-6 7-6s7 2 7 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Sopir Berpengalaman</h3>
+              <p>Sopir bersim, ramah, dan memahami rute wisata di berbagai daerah.</p>
+            </article>
+            <article class="why-card reveal">
+              <span class="why-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  <circle cx="18" cy="17" r="2" stroke="currentColor" stroke-width="2" />
+                </svg>
+              </span>
+              <h3>Harga Transparan</h3>
+              <p>Tarif jelas sejak awal, tanpa biaya tersembunyi. Bisa nego untuk rombongan.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services" id="layanan">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-eyebrow">Layanan</span>
+            <h2>Solusi transport untuk setiap kebutuhan perjalanan</h2>
+            <p>
+              Dari perjalanan keluarga hingga rombongan besar, kami menyediakan layanan
+              yang siap disesuaikan dengan tujuan dan jumlah penumpang Anda.
+            </p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                  <path d="m14.5 9.5-2 5-5 2 2-5 5-2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                </svg>
+              </span>
+              <h3>Wisata</h3>
+              <p>
+                Liburan keluarga, outing kantor, dan city tour ke destinasi favorit. Kami
+                atur rute dan jadwal agar perjalanan Anda santai dan menyenangkan.
+              </p>
+              <ul>
+                <li>Rute fleksibel sesuai permintaan</li>
+                <li>Destinasi dalam dan luar kota</li>
+                <li>Penjemputan di titik kumpul</li>
+              </ul>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M3 9.5 12 5l9 4.5-9 4.5-9-4.5Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M7.5 11.5V17c0 1.4 2 2.5 4.5 2.5s4.5-1.1 4.5-2.5v-5.5" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M21 9.5v5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Study Tour</h3>
+              <p>
+                Perjalanan edukatif untuk sekolah dan kampus, dari kunjungan industri dan
+                museum hingga wisata belajar dengan pendamping yang berpengalaman.
+              </p>
+              <ul>
+                <li>Koordinasi dengan guru pendamping</li>
+                <li>Armada sesuai jumlah siswa</li>
+                <li>Bisa paket plus penginapan</li>
+              </ul>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3c2.5 2.5 4 5.4 4 8.5A4 4 0 0 1 8 11.5C8 8.4 9.5 5.5 12 3Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                  <path d="M5 21h14M12 11v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Ziarah</h3>
+              <p>
+                Perjalanan ziarah yang tenang dan khusyuk ke makam ulama dan tempat-tempat
+                suci. Jadwal menyesuaikan rangkaian ibadah rombongan Anda.
+              </p>
+              <ul>
+                <li>Jadwal menyesuaikan rangkaian ziarah</li>
+                <li>Sopir ramah dan berpengalaman</li>
+                <li>Armada bersih dan nyaman</li>
+              </ul>
+            </article>
+
+            <article class="service-card reveal">
+              <span class="service-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="9" cy="9" r="3" stroke="currentColor" stroke-width="2" />
+                  <circle cx="17" cy="10" r="2.5" stroke="currentColor" stroke-width="2" />
+                  <path d="M3.5 20c0-3 2.5-5 5.5-5s5.5 2 5.5 5M14.5 20c0-2.2 1.8-3.8 4-3.8 1.7 0 3 .8 3.5 2.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </span>
+              <h3>Perjalanan Rombongan</h3>
+              <p>
+                Solusi untuk grup besar: komunitas, perusahaan, instansi, hingga kegiatan
+                keagamaan. Satu unit atau banyak armada — kami siapkan dengan rapi.
+              </p>
+              <ul>
+                <li>Melayani grup hingga ratusan penumpang</li>
+                <li>Multi-unit untuk grup besar</li>
+                <li>Faktur dan kontrak resmi</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="service-cta reveal">
+            <div>
+              <strong>Butuh bus untuk rombongan Anda?</strong>
+              <span>Beri tahu kami tujuan dan jumlah penumpang, kami bantu pilih armadanya.</span>
+            </div>
+            <a
+              class="btn btn-light"
+              data-wa="Halo PO TYAGA TRANSPORT, saya ingin menanyakan sewa bus untuk rombongan. Tujuan: ___, jumlah penumpang: ___."
+            >
+              Bicara via WhatsApp
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section fleet" id="armada">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-eyebrow">Armada</span>
+            <h2>Beragam bus sesuai kebutuhan rombongan</h2>
+            <p>
+              Dari Hiace 14 kursi hingga Big Bus 59 kursi — semua armada terawat, ber-AC,
+              dan dilengkapi fasilitas penunjang perjalanan.
+            </p>
+          </div>
+
+          <div class="fleet-grid">
+            <article class="fleet-card reveal">
+              <div class="fleet-image">
+                <img
+                  src="https://images.pexels.com/photos/41679368/pexels-photo-41679368.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=900&amp;h=700&amp;q=80"
+                  alt="Bus pariwisata kelas besar"
+                  width="900"
+                  height="700"
+                  loading="lazy"
+                />
+                <span class="fleet-badge">Big Bus</span>
+                <span class="fleet-capacity">59 kursi</span>
+              </div>
+              <div class="fleet-body">
+                <h3>Tyaga Executive 59</h3>
+                <p>
+                  Bus pariwisata kelas eksekutif untuk perjalanan jarak jauh. Kursi empuk,
+                  kabin lega, dan perjalanan yang tenang.
+                </p>
+                <div class="fleet-foot">
+                  <span>Mulai Rp 1.850.000 / hari</span>
+                  <a
+                    class="fleet-wa"
+                    data-wa="Halo PO TYAGA TRANSPORT, saya ingin menanyakan ketersediaan Tyaga Executive 59 (59 kursi). Mohon info tarif dan jadwalnya."
+                    aria-label="Tanyakan Tyaga Executive 59 via WhatsApp"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                    </svg>
+                    Info
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fleet-card reveal">
+              <div class="fleet-image">
+                <img
+                  src="https://images.pexels.com/photos/2696083/pexels-photo-2696083.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=900&amp;h=700&amp;q=80"
+                  alt="Bus pariwisata kelas prime"
+                  width="900"
+                  height="700"
+                  loading="lazy"
+                />
+                <span class="fleet-badge">Big Bus</span>
+                <span class="fleet-capacity">47 kursi</span>
+              </div>
+              <div class="fleet-body">
+                <h3>Tyaga Prime 47</h3>
+                <p>
+                  Kelas prime dengan konfigurasi 2-1, kursi lebih lebar, dan leg room lebih
+                  nyaman — favorit rombongan dan perusahaan.
+                </p>
+                <div class="fleet-foot">
+                  <span>Mulai Rp 1.950.000 / hari</span>
+                  <a
+                    class="fleet-wa"
+                    data-wa="Halo PO TYAGA TRANSPORT, saya ingin menanyakan ketersediaan Tyaga Prime 47 (47 kursi). Mohon info tarif dan jadwalnya."
+                    aria-label="Tanyakan Tyaga Prime 47 via WhatsApp"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                    </svg>
+                    Info
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fleet-card reveal">
+              <div class="fleet-image">
+                <img
+                  src="https://images.pexels.com/photos/35476245/pexels-photo-35476245.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=900&amp;h=700&amp;q=80"
+                  alt="Medium bus pariwisata"
+                  width="900"
+                  height="700"
+                  loading="lazy"
+                />
+                <span class="fleet-badge">Medium Bus</span>
+                <span class="fleet-capacity">29 kursi</span>
+              </div>
+              <div class="fleet-body">
+                <h3>Tyaga Comfort 29</h3>
+                <p>
+                  Pilihan tepat untuk grup kecil hingga menengah. Lincah di jalan perkotaan
+                  dan tetap nyaman untuk perjalanan provinsi.
+                </p>
+                <div class="fleet-foot">
+                  <span>Mulai Rp 1.250.000 / hari</span>
+                  <a
+                    class="fleet-wa"
+                    data-wa="Halo PO TYAGA TRANSPORT, saya ingin menanyakan ketersediaan Tyaga Comfort 29 (29 kursi). Mohon info tarif dan jadwalnya."
+                    aria-label="Tanyakan Tyaga Comfort 29 via WhatsApp"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                    </svg>
+                    Info
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fleet-card reveal">
+              <div class="fleet-image">
+                <img
+                  src="https://images.pexels.com/photos/24738022/pexels-photo-24738022.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=900&amp;h=700&amp;q=80"
+                  alt="Kabin bus pariwisata"
+                  width="900"
+                  height="700"
+                  loading="lazy"
+                />
+                <span class="fleet-badge">Medium Bus</span>
+                <span class="fleet-capacity">19 kursi</span>
+              </div>
+              <div class="fleet-body">
+                <h3>Tyaga City 19</h3>
+                <p>
+                  Medium bus gesit untuk city tour, antar-jemput karyawan, dan rombongan
+                  skala kecil yang tetap nyaman.
+                </p>
+                <div class="fleet-foot">
+                  <span>Mulai Rp 950.000 / hari</span>
+                  <a
+                    class="fleet-wa"
+                    data-wa="Halo PO TYAGA TRANSPORT, saya ingin menanyakan ketersediaan Tyaga City 19 (19 kursi). Mohon info tarif dan jadwalnya."
+                    aria-label="Tanyakan Tyaga City 19 via WhatsApp"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                    </svg>
+                    Info
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fleet-card reveal">
+              <div class="fleet-image">
+                <img
+                  src="https://images.pexels.com/photos/38656163/pexels-photo-38656163.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=900&amp;h=700&amp;q=80"
+                  alt="Elf pariwisata"
+                  width="900"
+                  height="700"
+                  loading="lazy"
+                />
+                <span class="fleet-badge">Elf / Hiace</span>
+                <span class="fleet-capacity">17 kursi</span>
+              </div>
+              <div class="fleet-body">
+                <h3>Tyaga Elf 17</h3>
+                <p>
+                  Elf pariwisata yang praktis dan hemat untuk rombongan kecil, keluarga
+                  besar, dan perjalanan harian dalam kota.
+                </p>
+                <div class="fleet-foot">
+                  <span>Mulai Rp 750.000 / hari</span>
+                  <a
+                    class="fleet-wa"
+                    data-wa="Halo PO TYAGA TRANSPORT, saya ingin menanyakan ketersediaan Tyaga Elf 17 (17 kursi). Mohon info tarif dan jadwalnya."
+                    aria-label="Tanyakan Tyaga Elf 17 via WhatsApp"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                    </svg>
+                    Info
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="fleet-card reveal">
+              <div class="fleet-image">
+                <img
+                  src="https://images.pexels.com/photos/41679423/pexels-photo-41679423.jpeg?auto=compress&amp;cs=tinysrgb&amp;fit=crop&amp;w=900&amp;h=700&amp;q=80"
+                  alt="Hiace pariwisata"
+                  width="900"
+                  height="700"
+                  loading="lazy"
+                />
+                <span class="fleet-badge">Elf / Hiace</span>
+                <span class="fleet-capacity">14 kursi</span>
+              </div>
+              <div class="fleet-body">
+                <h3>Tyaga Hiace 14</h3>
+                <p>
+                  Hiace nyaman untuk eksekutif, delegasi, dan keluarga. Kabin bersih dan
+                  mudah masuk area wisata.
+                </p>
+                <div class="fleet-foot">
+                  <span>Mulai Rp 850.000 / hari</span>
+                  <a
+                    class="fleet-wa"
+                    data-wa="Halo PO TYAGA TRANSPORT, saya ingin menanyakan ketersediaan Tyaga Hiace 14 (14 kursi). Mohon info tarif dan jadwalnya."
+                    aria-label="Tanyakan Tyaga Hiace 14 via WhatsApp"
+                  >
+                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                    </svg>
+                    Info
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="fleet-note reveal">
+            Tarif di atas merupakan estimasi awal dan dapat berubah mengikuti jarak, durasi,
+            dan musim liburan. Hubungi kami untuk penawaran terbaik.
+          </p>
+        </div>
+      </section>
+
+      <section class="section booking" id="pemesanan">
+        <div class="container">
+          <div class="section-head reveal">
+            <span class="section-eyebrow">Pemesanan</span>
+            <h2>Buat pemesanan bus Anda</h2>
+            <p>
+              Isi formulir berikut, lalu tim kami akan mengonfirmasi ketersediaan dan
+              tarif melalui WhatsApp.
+            </p>
+          </div>
+
+          <div class="booking-grid">
+            <div class="booking-form-card reveal">
+              <form id="bookingForm" novalidate>
+                <div class="form-grid">
+                  <div class="form-group">
+                    <label for="bookingNama">Nama pemesan</label>
+                    <input
+                      type="text"
+                      id="bookingNama"
+                      name="nama"
+                      placeholder="Nama lengkap"
+                      autocomplete="name"
+                      maxlength="100"
+                      required
+                      aria-describedby="bookingNamaError"
+                      data-validate
+                    />
+                    <span class="form-error" id="bookingNamaError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="bookingPhone">Nomor WhatsApp</label>
+                    <input
+                      type="tel"
+                      id="bookingPhone"
+                      name="nomor_hp"
+                      placeholder="0812-3456-7890"
+                      inputmode="tel"
+                      autocomplete="tel"
+                      required
+                      aria-describedby="bookingPhoneError"
+                      data-validate
+                    />
+                    <span class="form-error" id="bookingPhoneError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="bookingLayanan">Layanan</label>
+                    <select
+                      id="bookingLayanan"
+                      name="layanan"
+                      required
+                      aria-describedby="bookingLayananError"
+                      data-validate
+                    >
+                      <option value="">Pilih layanan</option>
+                      <option value="Wisata">Wisata</option>
+                      <option value="Study Tour">Study Tour</option>
+                      <option value="Ziarah">Ziarah</option>
+                      <option value="Perjalanan Rombongan">Perjalanan Rombongan</option>
+                    </select>
+                    <span class="form-error" id="bookingLayananError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="bookingTanggal">Tanggal perjalanan</label>
+                    <input
+                      type="date"
+                      id="bookingTanggal"
+                      name="tanggal"
+                      required
+                      aria-describedby="bookingTanggalError"
+                      data-validate
+                    />
+                    <span class="form-error" id="bookingTanggalError" aria-live="polite"></span>
+                  </div>
+
+                  <div class="form-group form-group--full">
+                    <label for="bookingJumlah">Jumlah penumpang</label>
+                    <input
+                      type="number"
+                      id="bookingJumlah"
+                      name="jumlah_penumpang"
+                      min="1"
+                      max="100"
+                      step="1"
+                      inputmode="numeric"
+                      placeholder="Jumlah penumpang"
+                      required
+                      aria-describedby="bookingJumlahError"
+                      data-validate
+                    />
+                    <span class="form-error" id="bookingJumlahError" aria-live="polite"></span>
+                  </div>
+                </div>
+
+                <button class="btn btn-primary btn-block btn-large" type="submit" id="bookingSubmit">
+                  Kirim pemesanan
+                </button>
+                <p class="form-note">Data hanya digunakan untuk konfirmasi pemesanan.</p>
+                <div class="form-status" id="bookingStatus" role="status" aria-live="polite"></div>
+              </form>
+            </div>
+
+            <aside class="booking-aside reveal" aria-labelledby="bookingAsideTitle">
+              <h3 id="bookingAsideTitle">Proses pesanan</h3>
+              <p>Tiga langkah sederhana sebelum perjalanan Anda mulai.</p>
+              <ol class="booking-steps">
+                <li class="booking-step">
+                  <span class="booking-step-number" aria-hidden="true">01</span>
+                  <div>
+                    <strong>Kirim formulir</strong>
+                    <span>Data pemesanan Anda dikirim ke tim kami.</span>
+                  </div>
+                </li>
+                <li class="booking-step">
+                  <span class="booking-step-number" aria-hidden="true">02</span>
+                  <div>
+                    <strong>Konfirmasi via WhatsApp</strong>
+                    <span>Kami cek ketersediaan dan kirimkan tarif.</span>
+                  </div>
+                </li>
+                <li class="booking-step">
+                  <span class="booking-step-number" aria-hidden="true">03</span>
+                  <div>
+                    <strong>Nikmati perjalanan</strong>
+                    <span>Bus tiba sesuai jadwal yang disepakati.</span>
+                  </div>
+                </li>
+              </ol>
+              <a
+                class="btn btn-whatsapp btn-block"
+                data-wa="Halo PO TYAGA TRANSPORT, saya ingin konsultasi sebelum pemesanan. Tujuan: ___, tanggal: ___, jumlah penumpang: ___."
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+                </svg>
+                Konsultasi via WhatsApp
+              </a>
+              <p class="booking-aside-note">
+                Perlu bantuan? Tim kami siap membantu setiap hari, 07.00–21.00 WIB.
+              </p>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact" id="kontak">
+        <div class="container contact-grid">
+          <div class="contact-content reveal">
+            <span class="section-eyebrow section-eyebrow-light">Kontak</span>
+            <h2>Mari rencanakan perjalanan Anda bersama kami</h2>
+            <p>
+              Jelaskan tujuan, tanggal, dan jumlah penumpang Anda. Tim kami akan membantu
+              memilih armada dan memberikan estimasi tarif.
+            </p>
+
+            <ul class="contact-list">
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" stroke="currentColor" stroke-width="2" />
+                    <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="2" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Alamat</strong>
+                  <p>Jl. Raya Transportasi No. 12, Yogyakarta, Indonesia</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M6.5 3.5h11l2 4-9 7-9-7 2-4Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                    <path d="M4.5 17.5V21h4M19.5 17.5V21h-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Telepon</strong>
+                  <p><a href="tel:+6281234567890">0812-3456-7890</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3" y="5" width="18" height="14" rx="3" stroke="currentColor" stroke-width="2" />
+                    <path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:info@potyaga-transport.id">info@potyaga-transport.id</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+                    <path d="M12 7v5l3 2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <div>
+                  <strong>Jam layanan</strong>
+                  <p>Setiap hari, 07.00 – 21.00 WIB</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-card reveal">
+            <h3>Kirim pertanyaan melalui WhatsApp</h3>
+            <p>
+              Tim kami tersedia untuk menjawab pertanyaan dan konsultasi tarif. Kirim
+              pesan sekarang, mohon sertakan tujuan dan jumlah penumpang.
+            </p>
+            <a
+              class="btn btn-whatsapp btn-block btn-large"
+              data-wa="Halo PO TYAGA TRANSPORT, saya ingin bertanya tentang sewa bus pariwisata. Tujuan: ___, tanggal: ___, jumlah penumpang: ___."
+            >
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2c-5.5 0-9.96 4.46-9.96 9.96 0 1.76.46 3.42 1.27 4.86L2 22l5.32-1.32a9.9 9.9 0 0 0 4.72 1.2h.01c5.5 0 9.96-4.46 9.96-9.96S17.54 2 12.04 2Zm5.83 14.06c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.05.24-3.52-.73-2.96-1.18-4.82-4.2-4.97-4.4-.15-.2-1.18-1.58-1.18-3.03 0-1.45.75-2.17 1.02-2.47.27-.3.59-.37.8-.37.2 0 .4 0 .58.01.2.01.45-.07.71.54.26.61.9 2.24.97 2.4.07.15.12.33.02.53-.1.2-.15.33-.29.51-.15.18-.31.41-.44.55-.15.15-.3.31-.13.59.17.27.75 1.22 1.6 1.97 1.1.98 2.02 1.28 2.31 1.43.29.15.5.09.68-.05.18-.14.78-.91.99-1.23.2-.32.4-.27.68-.16.28.11 1.79.85 2.1 1 .3.15.5.22.57.35.07.13.07.72-.17 1.4Z" />
+              </svg>
+              Chat via WhatsApp
+            </a>
+
+            <div class="contact-meta">
+              <div class="meta-row">
+                <span>Telepon</span>
+                <a href="tel:+6281234567890">0812-3456-7890</a>
+              </div>
+              <div class="meta-row">
+                <span>Email</span>
+                <a href="mailto:info@potyaga-transport.id">info@potyaga-transport.id</a>
+              </div>
+              <div class="meta-row">
+                <span>Jam layanan</span>
+                <span>07.00 – 21.00 WIB</span>
+              </div>
+            </div>
+
+            <p class="contact-note">
+              Jika chat tidak segera terbalas, silakan coba lagi beberapa saat lagi.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand brand--light" href="#beranda" aria-label="PO TYAGA TRANSPORT, beranda">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <rect x="4" y="8" width="24" height="15" rx="4" stroke="currentColor" stroke-width="2" />
+                <path d="M4 13h24M9 23v3M23 23v3" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                <circle cx="10" cy="24" r="2.5" fill="currentColor" />
+                <circle cx="22" cy="24" r="2.5" fill="currentColor" />
+              </svg>
+            </span>
+            <span class="brand-text"><strong>PO TYAGA</strong><span>TRANSPORT</span></span>
+          </a>
+          <p>
+            Jasa bus pariwisata terpercaya untuk wisata, study tour, ziarah, dan
+            perjalanan rombongan.
+          </p>
+        </div>
+
+        <nav class="footer-links" aria-label="Navigasi footer">
+          <h4>Navigasi</h4>
+          <a href="#beranda">Beranda</a>
+          <a href="#tentang">Tentang Kami</a>
+          <a href="#layanan">Layanan</a>
+          <a href="#armada">Armada</a>
+          <a href="#pemesanan">Pemesanan</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+
+        <div class="footer-contact">
+          <h4>Kontak</h4>
+          <p><a href="tel:+6281234567890">0812-3456-7890</a></p>
+          <p><a href="mailto:info@potyaga-transport.id">info@potyaga-transport.id</a></p>
+          <p>Jl. Raya Transportasi No. 12, Yogyakarta</p>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; <span id="year">2026</span> PO TYAGA TRANSPORT. All rights reserved.</p>
+        <p>Teman Perjalanan Wisata Anda.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
